@@ -28,6 +28,13 @@ export const PARAGRAPH_POSTS: ParagraphPostConfig[] = [
     author: "sweetman",
     tags: ["sandboxes", "recoup", "labels", "agents", "vercel"],
   },
+  {
+    key: "BRING_YOUR_OWN_AGENT",
+    id: "ayIfLZbPNnS4CoMbbdm8",
+    url: "/blog/bring-your-own-agent",
+    author: "sweetman",
+    tags: ["recoup", "byoa", "agents", "cowork", "codex"],
+  },
 ];
 
 // Derived lookup by key for individual pages
