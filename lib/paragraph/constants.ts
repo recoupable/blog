@@ -29,6 +29,13 @@ export const PARAGRAPH_POSTS: ParagraphPostConfig[] = [
     tags: ["sandboxes", "recoup", "labels", "agents", "vercel"],
   },
   {
+    key: "INSTALL_MARKETPLACE_CLAUDE_DESKTOP",
+    id: "dqsem6sqIVt1wEDNYepW",
+    url: "/blog/install-marketplace-claude-desktop",
+    author: "",
+    tags: ["tutorial", "claude", "marketplace", "skills", "plugins"],
+  },
+  {
     key: "BRING_YOUR_OWN_AGENT",
     id: "ayIfLZbPNnS4CoMbbdm8",
     url: "/blog/bring-your-own-agent",
