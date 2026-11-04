@@ -7,24 +7,24 @@ const nextConfig = {
     mdxRs: true,
   },
   turbopack: {},
-  // Cutover: Research consolidated into the marketing app at
-  // recoupable.com/research. These 301s preserve SEO authority + inbound links
-  // from the old research.recoupable.com subdomain. See docs/research-cutover.md.
+  // Cutover: the blog moved into the marketing app at recoupable.dev/blog,
+  // keeping every slug. These 301s preserve SEO authority + inbound links
+  // to this standalone blog.
   async redirects() {
     return [
       {
         source: "/blog/:slug",
-        destination: "https://recoupable.com/research/:slug",
+        destination: "https://recoupable.dev/blog/:slug",
         permanent: true,
       },
       {
         source: "/blog",
-        destination: "https://recoupable.com/research",
+        destination: "https://recoupable.dev/blog",
         permanent: true,
       },
       {
         source: "/",
-        destination: "https://recoupable.com/research",
+        destination: "https://recoupable.dev/blog",
         permanent: true,
       },
     ];
